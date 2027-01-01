@@ -1,4 +1,3 @@
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1E90FF&height=120&section=header"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Anton&weight=700&size=35&pause=1000&color=FFFFFF&center=true&vCenter=true&width=1000&lines=Welcome+to+my+profile!;I'm+Laura.;Computer+Science+Student.;Backend+Developer.;Coffee+%2B+Code☕;Learning.+Building.+Growing.)](https://git.io/typing-svg)
@@ -8,6 +7,7 @@ Atualmente sou estudante de Ciência da Computação na Atitus Educação. Tenho
 </p>
 
 <h3 align="left">Stack:</h3>
+
 <div>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo" />
   <img width="12" />
@@ -23,6 +23,7 @@ Atualmente sou estudante de Ciência da Computação na Atitus Educação. Tenho
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo" />
 </div>
+
 <br>
 
 💻 <strong>Meu Portfólio:</strong><br>
@@ -36,7 +37,8 @@ Atualmente sou estudante de Ciência da Computação na Atitus Educação. Tenho
   </picture>
 </p>
 
-## 🤝 Contato
+<p><strong>🤝 Contato</strong></p>
+
 <div align="center">
   <a href="mailto:laurapdsz20@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
