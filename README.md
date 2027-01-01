@@ -42,8 +42,6 @@ Sou uma pessoa dedicada, responsável e comprometida com tudo o que faço. Busco
 
 </div>
 
-## 📊 Minhas contribuições
-
 <div align="center">
 
 <picture>
