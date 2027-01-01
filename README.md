@@ -1,4 +1,3 @@
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1E90FF&height=120&section=header"/>
 
 <div align="center">
@@ -9,7 +8,7 @@
 
 <br>
 
-## 👩‍💻 Sobre mim
+<p><strong>👩‍💻 Sobre mim</strong></p>
 
 Atualmente sou estudante de Ciência da Computação na Atitus Educação. Tenho interesse na área de Backend e gosto de aprender coisas novas para desenvolver minhas habilidades.
 
@@ -40,11 +39,9 @@ Sou uma pessoa dedicada, responsável e comprometida com tudo o que faço. Busco
 <p><strong>💻 Meu Portfólio</strong></p>
 
 <div align="center">
-
-<a href="https://laurasouzaa.github.io/" target="_blank">
-  <img src="https://img.shields.io/badge/ACESSAR%20MEU%20PORTF%C3%93LIO-1E90FF?style=for-the-badge&logo=github&logoColor=white" alt="Acessar meu portfólio"/>
-</a>
-
+  <a href="https://laurasouzaa.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/ACESSAR%20MEU%20PORTF%C3%93LIO-1E90FF?style=for-the-badge&logo=github&logoColor=white" alt="Acessar meu portfólio"/>
+  </a>
 </div>
 
 <br><br>
@@ -62,13 +59,11 @@ Sou uma pessoa dedicada, responsável e comprometida com tudo o que faço. Busco
 <p><strong>🤝 Contato</strong></p>
 
 <div align="center">
-
-<a href="mailto:laurapdsz20@gmail.com">
-  <img src="https://img.shields.io/badge/GMAIL-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/laura-portella/" target="_blank">
-  <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
+  <a href="mailto:laurapdsz20@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/laura-portella/" target="_blank">
+    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
 </div>
